@@ -144,14 +144,3 @@ bdm-capstone/
 ## 📜 Academic Context
 
 This project was submitted as the **BDM Capstone Project** for the **BS in Data Science & Applications** degree program offered by the **Indian Institute of Technology, Madras (IIT Madras)**.
-
-> *All recommendations are within the context of the academic project. The institution does not endorse any claims or comments.*
-
----
-
-## 📬 Connect
-
-**Kaustubh Dwivedi**
-- 🎓 IIT Madras BS Data Science | Roll: 23F2004499
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile) ← *update this*
-- 📧 23f2004499@ds.study.iitm.ac.in
