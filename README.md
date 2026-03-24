@@ -33,7 +33,7 @@ Using two years of real business data, this project identifies actionable strate
 ## 📁 Repository Structure
 
 ```
-bdm-capstone/
+BDM-capstone_project/
 │
 ├── data/
 │   ├── INVENTORY_DATASET.xlsx        # Inventory data (Apr 2022 – Mar 2024)
@@ -45,7 +45,8 @@ bdm-capstone/
 ├── reports/
 │   ├── Proposal_Report.pdf           # Project proposal
 │   ├── Midterm_Report.pdf            # Midterm findings
-│   └── Final_Report.pdf              # Complete analysis & recommendations
+│   ├── Final_Report.pdf              # Complete analysis & recommendations
+│   └── BDM_Capstone_Presentation.pptx # Final project presentation deck
 │
 └── README.md
 ```
